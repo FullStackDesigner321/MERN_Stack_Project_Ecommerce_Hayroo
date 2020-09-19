@@ -1,4 +1,5 @@
 import React,{Fragment} from 'react';
+import {isAdmin} from "../../shop";
 
 const AdminSidebar = (props) => {
   return (
