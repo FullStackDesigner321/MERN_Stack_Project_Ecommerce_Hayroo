@@ -1,6 +1,6 @@
 import React,{Fragment,useContext,useState} from 'react';
 import {CategoryContext} from "./index";
-import {createCategroy,getAllCategory} from "./FetchApi";
+import {createCategory,getAllCategory} from "./FetchApi";
 
 const AddCategoryModal = (props) => {
   
@@ -37,7 +37,7 @@ const AddCategoryModal = (props) => {
     }
 
     try {
-  		let responseData = await createCategroy(fData);
+  		let responseData = await createCategory(fData);
       if(responseData.success){
         fetchData();
         setFdata({...fData,cName:"",cDescription:"",cImage:"",cStatus:"Active",success:responseData.success,error:false})
